@@ -15,7 +15,11 @@
       "Bash(git init)",
       "Bash(git branch -M main)",
       "Bash(git remote add origin https://github.com/chees0830-a11y/vibe.git)",
-      "Bash(git add -A)"
+      "Bash(git add -A)",
+      "Bash(git commit:*)",
+      "Bash(git config user.email \"chees0830@gmail.com\")",
+      "Bash(git config user.name \"chees0830-a11y\")",
+      "Bash(git push -u origin main)"
     ]
   }
 }
