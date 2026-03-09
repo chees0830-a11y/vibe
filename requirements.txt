@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+sqlalchemy
+psycopg2-binary
+selenium
+webdriver-manager
+python-dotenv
+requests
+pdfkit
+beautifulsoup4
+openpyxl

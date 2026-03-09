@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"/c/Program Files/PostgreSQL/18/bin/pg_ctl.exe\" start:*)",
+      "Bash(netstat:*)",
+      "Bash(\"venv/Scripts/python.exe\":*)",
+      "Bash(powershell:*)",
+      "Bash(sc query:*)",
+      "Bash(\"/c/Program Files/PostgreSQL/18/bin/psql\":*)",
+      "Bash(PYTHONIOENCODING=utf-8 ./venv/Scripts/python.exe:*)",
+      "Bash(PYTHONIOENCODING=utf-8 python:*)",
+      "Bash(PYTHONIOENCODING=utf-8 \"venv/Scripts/python.exe\":*)",
+      "Bash(gh repo view chees0830-a11y/vibe)",
+      "Bash(git ls-remote https://github.com/chees0830-a11y/vibe.git)",
+      "Bash(git init)",
+      "Bash(git branch -M main)",
+      "Bash(git remote add origin https://github.com/chees0830-a11y/vibe.git)",
+      "Bash(git add -A)"
+    ]
+  }
+}

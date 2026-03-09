@@ -1,0 +1,660 @@
+{
+  "청구년월": [
+    {
+      "tag": "p",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3205",
+      "text": "마지막 청구년월을 기준으로 24개월의 월별요금을 확인할 수 있습니다",
+      "parent_tag": "li",
+      "parent_class": [
+        "w2group"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3204",
+      "parent_text": "마지막 청구년월을 기준으로 24개월의 월별요금을 확인할 수 있습니다"
+    },
+    {
+      "tag": "p",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3854",
+      "text": "이미 납부한 청구년월을 보시려면 청구년월 조회 후 인쇄하기 또는 세금계산서 재발행 업무를 이용하시기 바랍니다.",
+      "parent_tag": "li",
+      "parent_class": [
+        "w2group"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3853",
+      "parent_text": "이미 납부한 청구년월을 보시려면 청구년월 조회 후 인쇄하기 또는 세금계산서 재발행 업무를 이용하시기 바랍니다."
+    }
+  ],
+  "당월 청구 요금": [],
+  "당월요금계": [
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_month_pay",
+      "text": "당월요금계",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3320",
+      "parent_text": "당월요금계"
+    },
+    {
+      "tag": "span",
+      "class": [
+        "w2textbox",
+        "info"
+      ],
+      "id": "mf_wfm_layout_lbl_total",
+      "text": "(당월요금계)",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th",
+        "lg"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3334",
+      "parent_text": "청구금액(당월요금계)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel19",
+      "text": "당월요금계",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3708",
+      "parent_text": "당월요금계"
+    }
+  ],
+  "청구금액": [
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox",
+        "ast"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3335",
+      "text": "청구금액",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th",
+        "lg"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3334",
+      "parent_text": "청구금액(당월요금계)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel20",
+      "text": "청구금액",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3716",
+      "parent_text": "청구금액"
+    }
+  ],
+  "기본요금": [
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_gen_charge_0_gen_title",
+      "text": "기본요금",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_4042",
+      "parent_text": "기본요금"
+    },
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_gen_charge_1_gen_title",
+      "text": "예비기본요금",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_4047",
+      "parent_text": "예비기본요금"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3571",
+      "text": "기본요금",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3570",
+      "parent_text": "기본요금"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel9",
+      "text": "기본요금",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3629",
+      "parent_text": "기본요금"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel10",
+      "text": "예비기본요금",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3636",
+      "parent_text": "예비기본요금"
+    }
+  ],
+  "전력량요금": [
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_gen_charge_2_gen_title",
+      "text": "전력량요금",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_4052",
+      "parent_text": "전력량요금"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3579",
+      "text": "전력량요금",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "br_1",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3578",
+      "parent_text": "전력량요금"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel11",
+      "text": "전력량요금",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3644",
+      "parent_text": "전력량요금"
+    }
+  ],
+  "기후환경요금": [
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_gen_charge_3_gen_title",
+      "text": "기후환경요금",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_4057",
+      "parent_text": "기후환경요금"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel12",
+      "text": "기후환경요금",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3652",
+      "parent_text": "기후환경요금"
+    }
+  ],
+  "연료비조정액": [
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_gen_charge_4_gen_title",
+      "text": "연료비조정액",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_4062",
+      "parent_text": "연료비조정액"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel13",
+      "text": "연료비조정액",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3660",
+      "parent_text": "연료비조정액"
+    }
+  ],
+  "부가가치세": [
+    {
+      "tag": "a",
+      "class": [
+        "w2anchor2"
+      ],
+      "id": "mf_wfm_header_gnb_btnPCSiteMap40",
+      "text": "부가가치세 신고방법",
+      "parent_tag": "li",
+      "parent_class": [
+        "w2group"
+      ],
+      "parent_id": "mf_wfm_header_gnb_wq_uuid_344",
+      "parent_text": "요금상계거래제도요금상계거래 개요요금상계거래 신청방법요금상계업무 업무처리절차전기요금계산 방법부가가치세 신고방법발전설비 유지관리법"
+    },
+    {
+      "tag": "a",
+      "class": [
+        "w2anchor2"
+      ],
+      "id": "mf_wfm_header_gnb_wq_uuid_587",
+      "text": "부가가치세 신고방법",
+      "parent_tag": "li",
+      "parent_class": [
+        "w2group"
+      ],
+      "parent_id": "mf_wfm_header_gnb_wq_uuid_586",
+      "parent_text": "부가가치세 신고방법"
+    },
+    {
+      "tag": "label",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_gen_charge_t_0_gen_title_t",
+      "text": "부가가치세",
+      "parent_tag": "div",
+      "parent_class": [
+        "w2group",
+        "col_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_4072",
+      "parent_text": "부가가치세"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_paylabel16",
+      "text": "부가가치세",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3684",
+      "parent_text": "부가가치세"
+    }
+  ],
+  "전력기반기금": [],
+  "당월사용량": [],
+  "경부하": [
+    {
+      "tag": "caption",
+      "class": [
+        "w2group",
+        "setcaption"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3435",
+      "text": "구분,유효,무효,심야(경부하),주간(중간부하),저녁(최대부하),심야(경부하제외) 을(를) 나타낸 표",
+      "parent_tag": "table",
+      "parent_class": [
+        "w2group",
+        "w2tb",
+        "type1",
+        "tac"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3434",
+      "parent_text": "구분,유효,무효,심야(경부하),주간(중간부하),저녁(최대부하),심야(경부하제외) 을(를) 나타낸 표구분유효무효심야(경부하)주간(중간부하)저녁(최대부하)심야(경부하제외)당월지침2,468.787,498.314,188.062,615.59전월지침2,290.567,383.184,126.792,585.62(당월-전월)지침178.22115.1361.2729.97계기배수"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3450",
+      "text": "심야(경부하)",
+      "parent_tag": "th",
+      "parent_class": [
+        "w2group",
+        "w2tb_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3449",
+      "parent_text": "심야(경부하)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3456",
+      "text": "심야(경부하제외)",
+      "parent_tag": "th",
+      "parent_class": [
+        "w2group",
+        "w2tb_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3455",
+      "parent_text": "심야(경부하제외)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3581",
+      "text": "심야시간(경부하)",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3580",
+      "parent_text": "심야시간(경부하)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3627",
+      "text": "경부하, 중간부하, 최대부하 요금 원미만 절사",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3626",
+      "parent_text": "경부하, 중간부하, 최대부하 요금 원미만 절사"
+    }
+  ],
+  "중간부하": [
+    {
+      "tag": "caption",
+      "class": [
+        "w2group",
+        "setcaption"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3389",
+      "text": "구 분,주간(중간부하),저녁(최대부하) 을(를) 나타낸 표",
+      "parent_tag": "table",
+      "parent_class": [
+        "w2group",
+        "w2tb",
+        "type1",
+        "tac"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3388",
+      "parent_text": "구 분,주간(중간부하),저녁(최대부하) 을(를) 나타낸 표구 분주간(중간부하)저녁(최대부하)당월지침36.48236.537전월지침35.9536계기배수9,6009,600peak(kW)50985107"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3399",
+      "text": "주간(중간부하)",
+      "parent_tag": "th",
+      "parent_class": [
+        "w2group",
+        "w2tb_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3398",
+      "parent_text": "주간(중간부하)"
+    },
+    {
+      "tag": "caption",
+      "class": [
+        "w2group",
+        "setcaption"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3435",
+      "text": "구분,유효,무효,심야(경부하),주간(중간부하),저녁(최대부하),심야(경부하제외) 을(를) 나타낸 표",
+      "parent_tag": "table",
+      "parent_class": [
+        "w2group",
+        "w2tb",
+        "type1",
+        "tac"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3434",
+      "parent_text": "구분,유효,무효,심야(경부하),주간(중간부하),저녁(최대부하),심야(경부하제외) 을(를) 나타낸 표구분유효무효심야(경부하)주간(중간부하)저녁(최대부하)심야(경부하제외)당월지침2,468.787,498.314,188.062,615.59전월지침2,290.567,383.184,126.792,585.62(당월-전월)지침178.22115.1361.2729.97계기배수"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3452",
+      "text": "주간(중간부하)",
+      "parent_tag": "th",
+      "parent_class": [
+        "w2group",
+        "w2tb_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3451",
+      "parent_text": "주간(중간부하)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3595",
+      "text": "주간(중간부하)",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3594",
+      "parent_text": "주간(중간부하)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3627",
+      "text": "경부하, 중간부하, 최대부하 요금 원미만 절사",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3626",
+      "parent_text": "경부하, 중간부하, 최대부하 요금 원미만 절사"
+    }
+  ],
+  "최대부하": [
+    {
+      "tag": "caption",
+      "class": [
+        "w2group",
+        "setcaption"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3389",
+      "text": "구 분,주간(중간부하),저녁(최대부하) 을(를) 나타낸 표",
+      "parent_tag": "table",
+      "parent_class": [
+        "w2group",
+        "w2tb",
+        "type1",
+        "tac"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3388",
+      "parent_text": "구 분,주간(중간부하),저녁(최대부하) 을(를) 나타낸 표구 분주간(중간부하)저녁(최대부하)당월지침36.48236.537전월지침35.9536계기배수9,6009,600peak(kW)50985107"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3401",
+      "text": "저녁(최대부하)",
+      "parent_tag": "th",
+      "parent_class": [
+        "w2group",
+        "w2tb_th"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3400",
+      "parent_text": "저녁(최대부하)"
+    },
+    {
+      "tag": "caption",
+      "class": [
+        "w2group",
+        "setcaption"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3435",
+      "text": "구분,유효,무효,심야(경부하),주간(중간부하),저녁(최대부하),심야(경부하제외) 을(를) 나타낸 표",
+      "parent_tag": "table",
+      "parent_class": [
+        "w2group",
+        "w2tb",
+        "type1",
+        "tac"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3434",
+      "parent_text": "구분,유효,무효,심야(경부하),주간(중간부하),저녁(최대부하),심야(경부하제외) 을(를) 나타낸 표구분유효무효심야(경부하)주간(중간부하)저녁(최대부하)심야(경부하제외)당월지침2,468.787,498.314,188.062,615.59전월지침2,290.567,383.184,126.792,585.62(당월-전월)지침178.22115.1361.2729.97계기배수"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3454",
+      "text": "저녁(최대부하)",
+      "parent_tag": "th",
+      "parent_class": [
+        "w2group",
+        "w2tb_th",
+        "br_1"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3453",
+      "parent_text": "저녁(최대부하)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3609",
+      "text": "저녁(최대부하)",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3608",
+      "parent_text": "저녁(최대부하)"
+    },
+    {
+      "tag": "div",
+      "class": [
+        "w2textbox"
+      ],
+      "id": "mf_wfm_layout_wq_uuid_3627",
+      "text": "경부하, 중간부하, 최대부하 요금 원미만 절사",
+      "parent_tag": "td",
+      "parent_class": [
+        "w2group",
+        "w2tb_td",
+        "w2tb_noTH"
+      ],
+      "parent_id": "mf_wfm_layout_wq_uuid_3626",
+      "parent_text": "경부하, 중간부하, 최대부하 요금 원미만 절사"
+    }
+  ]
+}

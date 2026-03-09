@@ -1,0 +1,103 @@
+
+    <!DOCTYPE html>
+    <html lang="ko">
+    <head>
+        <meta charset="UTF-8">
+        <title>전력비 결산 보고서</title>
+        <style>
+            body { font-family: 'Malgun Gothic', sans-serif; margin: 40px; color: #333; }
+            h1 { color: #1F4E79; border-bottom: 2px solid #1F4E79; padding-bottom: 10px; }
+            h2 { color: #153A5B; margin-top: 30px; }
+            table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 12px; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: right; }
+            th { background-color: #f2f2f2; text-align: center; color: #333; }
+            .kpi-container { display: flex; justify-content: space-between; margin-bottom: 30px; }
+            .kpi-box { background: #f8f9fa; padding: 20px; border-radius: 5px; width: 45%; text-align: center; }
+            .kpi-value { font-size: 24px; font-weight: bold; color: #1F4E79; }
+        </style>
+    </head>
+    <body>
+        <h1>전력비 결산 보고서</h1>
+        <p>생성일시: 2026-03-09 18:41:18</p>
+        
+        <div class="kpi-container">
+            <div class="kpi-box">
+                <div>총 청구 금액</div>
+                <div class="kpi-value">₩ 10,963,563,690</div>
+            </div>
+            <div class="kpi-box">
+                <div>총 전력 사용량</div>
+                <div class="kpi-value">65,596,441 kWh</div>
+            </div>
+        </div>
+        
+        <h2>상세 내역</h2>
+        <table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>building_name</th>
+      <th>billing_month</th>
+      <th>total_amount</th>
+      <th>total_usage</th>
+      <th>base_fee</th>
+      <th>usage_fee</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>강남</td>
+      <td>2025-12</td>
+      <td>542713630</td>
+      <td>3125520.0</td>
+      <td>43948800</td>
+      <td>389894552</td>
+    </tr>
+    <tr>
+      <td>목동1</td>
+      <td>2025-12</td>
+      <td>2576883560</td>
+      <td>14805133.0</td>
+      <td>213563700</td>
+      <td>1846441993</td>
+    </tr>
+    <tr>
+      <td>목동2</td>
+      <td>2025-12</td>
+      <td>2610690610</td>
+      <td>14848169.0</td>
+      <td>235351710</td>
+      <td>1852087939</td>
+    </tr>
+    <tr>
+      <td>용산</td>
+      <td>2025-12</td>
+      <td>3849003230</td>
+      <td>21665280.0</td>
+      <td>264176640</td>
+      <td>2836430100</td>
+    </tr>
+    <tr>
+      <td>분당</td>
+      <td>2025-12</td>
+      <td>1384272660</td>
+      <td>7955167.0</td>
+      <td>114924150</td>
+      <td>991641324</td>
+    </tr>
+    <tr>
+      <td>천안</td>
+      <td>2025-12</td>
+      <td>0</td>
+      <td>3197172.0</td>
+      <td>48471210</td>
+      <td>398461951</td>
+    </tr>
+  </tbody>
+</table>
+        
+        <div style="margin-top: 50px; font-size: 10px; color: #999; text-align: center;">
+            본 보고서는 Electricity Bill Master 시스템에 의해 자동 생성되었습니다.
+        </div>
+    </body>
+    </html>
+    
